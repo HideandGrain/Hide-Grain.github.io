@@ -1,0 +1,52 @@
+/* Home page (index.html) */
+
+.hero {
+  padding-block: 3.5rem;
+}
+
+.hero-inner {
+  display: grid;
+  grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
+  gap: 2.5rem;
+  align-items: center;
+}
+
+.hero-body {
+  margin-top: 1rem;
+  max-width: 32rem;
+}
+
+.hero-actions {
+  margin-top: 1.75rem;
+  display: flex;
+  flex-wrap: wrap;
+  gap: 1rem;
+}
+
+.hero-media {
+  display: flex;
+  justify-content: center;
+}
+
+.hero-placeholder {
+  width: 100%;
+  max-width: 320px;
+  aspect-ratio: 3 / 4;
+  border-radius: 1.5rem;
+  padding: 1.5rem;
+  border: 1px dashed rgba(0, 0, 0, 0.12);
+  background: radial-gradient(circle at top left, rgba(255, 255, 255, 0.9), rgba(222, 210, 193, 0.8));
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  font-size: 0.85rem;
+  color: var(--text-soft);
+}
+
+@media (max-width: 900px) {
+  .hero-inner {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 2rem;
+  }
+}
